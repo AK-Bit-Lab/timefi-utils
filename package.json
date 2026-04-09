@@ -1,0 +1,27 @@
+{
+  "name": "timefi-utils",
+  "version": "1.0.1",
+  "description": "Utility functions for TimeFi ecosystem",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "AdekunleBamz",
+  "keywords": [
+    "stacks",
+    "bitcoin",
+    "clarity",
+    "defi",
+    "time-lock",
+    "utils"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdekunleBamz/TimeFi-Protocol.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AdekunleBamz/TimeFi-Protocol/issues"
+  },
+  "homepage": "https://github.com/AdekunleBamz/TimeFi-Protocol#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
